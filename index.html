@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YourBrand AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0b0f1a;
+  color: #fff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.gradient {
+  background: linear-gradient(90deg, #5eead4, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  color: #9ca3af;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 26px;
+  margin: 5px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #5eead4, #60a5fa);
+  color: black;
+}
+
+.btn-secondary {
+  border: 1px solid #374151;
+  color: #fff;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* sections */
+.section {
+  margin-top: 120px;
+}
+
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111827;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #60a5fa;
+}
+
+/* pricing */
+.price {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+/* subtle animation */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero fade">
+    <h1>
+      AI Chatbot That <br>
+      <span class="gradient">Talks Like You</span>
+    </h1>
+
+    <p>
+      Reply instantly, take bookings, and never miss a customer — 24/7.
+    </p>
+
+    <a href="#" class="btn btn-primary">Start Free</a>
+    <a href="#" class="btn btn-secondary">Chat on WhatsApp</a>
+  </div>
+
+  <!-- PROBLEM -->
+  <div class="section fade">
+    <h2>You're losing customers without knowing</h2>
+    <div class="grid">
+      <div class="card">Slow replies → customers leave</div>
+      <div class="card">Missed messages → lost revenue</div>
+      <div class="card">Repeating same answers daily</div>
+    </div>
+  </div>
+
+  <!-- SOLUTION -->
+  <div class="section fade">
+    <h2>Let AI handle your conversations</h2>
+    <p style="color:#9ca3af;">
+      Our chatbot replies instantly, learns how you talk, and improves over time.
+    </p>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="section fade">
+    <h2>Everything you need</h2>
+    <div class="grid">
+      <div class="card">Answer FAQs (menu, pricing, location)</div>
+      <div class="card">Take bookings & pre-orders</div>
+      <div class="card">Works on WhatsApp & website</div>
+      <div class="card">Learns your tone</div>
+      <div class="card">Escalates to you when needed</div>
+      <div class="card">Improves automatically</div>
+    </div>
+  </div>
+
+  <!-- USE CASE -->
+  <div class="section fade">
+    <h2>Built for</h2>
+    <p style="color:#9ca3af;">
+      Restaurants · Cafes · Property Agents · Insurance · Loan Advisors
+    </p>
+  </div>
+
+  <!-- PRICING -->
+  <div class="section fade">
+    <h2>Simple pricing</h2>
+    <div class="price">RM9.90/month</div>
+    <p style="color:#9ca3af;">Start small. Cancel anytime.</p>
+  </div>
+
+  <!-- CTA -->
+  <div class="section fade">
+    <h2>Start automating today</h2>
+    <a href="#" class="btn btn-primary">Get Started</a>
+  </div>
+
+</div>
+
+</body>
+</html>
